@@ -1,0 +1,6 @@
+[package]
+name = "auto-repo-mh6jp3qn-11"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
